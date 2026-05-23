@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nandini Portfolio</title>
+    <meta name="description" content="Nandini - Full Stack Developer Intern portfolio showcasing skills, projects, and contact information">
+    <meta name="keywords" content="Full Stack Developer, Portfolio, HTML, CSS, JavaScript, React, Node.js">
+    <meta name="author" content="Nandini">
+    <link rel="stylesheet" href="Profile.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>My Portfolio</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <img src="profile.jpg" alt="Nandini profile picture" class="hero-img">
+    <h1>Hi, I'm Nandini 👋</h1>
+    <p>Full Stack Developer Intern</p>
+    <p>I build simple and clean web applications.</p>
+    <button onclick="scrollToContact()">Contact Me</button>
+    <a href="My_resume.pdf" download><button>Download Resume</button></a>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate web development intern with a strong interest in full-stack technologies, actively building real-world projects to enhance my skills and practical knowledge.</p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-box">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>Java</span>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-container">
+        <div class="project">
+            <h3>Golf App</h3>
+            <p>Designed and developed a Golf Application, implementing responsive design and interactive features to enhance user experience and showcase full-stack development skills.</p>
+        </div>
+        <div class="project">
+           <h3>Dialog Picker</h3>
+            <p>Designed and implemented a Dialog Picker in an Android application using Java/XML, improving user experience by providing a smooth and interactive input selection interface.</p>
+        </div>
+        <div class="project">
+            <h3>Foodie Restaurant</h3>
+            <p>Developed a responsive restaurant website using HTML, CSS, and JavaScript, featuring a modern UI and structured layout.
+Implemented interactive elements such as menu display and contact form with real-time validation.
+Ensured mobile responsiveness and improved user experience through intuitive navigation and design.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name"><br><br>
+        <input type="email" id="email" placeholder="Your Email"><br><br>
+        <textarea id="message" placeholder="Your Message"></textarea><br><br>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Nandini | <a href="https://github.com/Nandini1564" target="_blank">GitHub</a> | <a href="https://www.linkedin.com/in/nandini-chikati-31225535b" target="_blank">LinkedIn</a></p>
+</footer>
+
+<script src="profile.js"></script>
+</body>
+</html>
